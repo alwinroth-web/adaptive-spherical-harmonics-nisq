@@ -55,7 +55,7 @@ If you use this code or benchmark in your research, please cite the open-access 
   title        = {AI-Trained Adaptive Spherical-Harmonic Basis Sets for Near-Term Quantum Chemistry},
   year         = {2026},
   publisher    = {Zenodo},
-  url          = {https://zenodo.org}
+  url          = {https://zenodo.org/records/24387206}
 }
 ```
 
