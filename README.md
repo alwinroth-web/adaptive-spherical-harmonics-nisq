@@ -1,6 +1,6 @@
 # Adaptive Spherical-Harmonic Basis Sets for NISQ Quantum Chemistry (70.8% Qubit Reduction)
 
-**Author:** Alwin Roth (Independent Researcher, France)  
+**Author:** Alwin Roth (Independent Researcher, ) 
 **ORCID:** [0009-0009-9467-0956](https://orcid.org)  
 **Preprint (Zenodo / CERN):**  https://zenodo.org/records/24387206 
 **License:** MIT License
