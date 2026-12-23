@@ -6,7 +6,7 @@
 **License:** MIT License
 ## Implementation Playbook & Enterprise R&D
 
-* **Step-by-Step Mathematical Playbook + Extended Benchmark Bundle ($199):** [Download on Gumroad](https://gumroad.com)
+* **Step-by-Step Mathematical Playbook + Extended Benchmark Bundle ($199):** [Download on Gumroad](https://alwinroth.gumroad.com/l/quantum-bohr-basis-pack)
 * **Custom SDK Integration (Qiskit, PennyLane, NVIDIA CUDA-Q, Azure Quantum, Amazon Braket, Riverlane Deltaflow, Qunasys QURI Parts, SpinQit, OriginQ QPanda & more) & Commercial Licensing (US, UK, Switzerland, Japan, South Korea, China & APAC):** [Book a 15-minute technical call with Alwin Roth](https://cal.com)
 
 
